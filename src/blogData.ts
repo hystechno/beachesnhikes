@@ -2408,13 +2408,114 @@ One more don't: the Haiku Stairs ("Stairway to Heaven") may look tempting on soc
 • GoHawaii (Hawaii Tourism Authority) — Island Guides & Responsible Travel (gohawaii.com)`,
     ],
   },
+  {
+    id: "manta-ray-night-snorkel-big-island",
+    title: "Manta Ray Night Snorkel Big Island: Complete Guide",
+    excerpt: "Is the manta ray night snorkel on the Big Island worth it? Yes — here's how to do it right: best Kona manta sites, 2026 costs, safety rules & booking tips.",
+    category: "Beaches",
+    author: "Beaches & Hikes",
+    date: "November 30, 2026",
+    readTime: "10 min read",
+    image: "/images/blog/manta-ray-night-snorkel-big-island.jpg",
+    tags: ["Manta Ray Night Snorkel", "Big Island", "Kona", "Snorkeling", "Manta Rays", "Hawaii Activities", "Night Snorkel", "Wildlife"],
+    content: [
+      `You're floating on the surface of the dark Pacific, holding a board ringed with glowing lights, when a shadow the size of a car door materializes from the black — then unfolds into a 12-foot manta ray doing slow-motion barrel rolls inches beneath your mask. The manta ray night snorkel on the Big Island isn't just the best thing to do in Kona; it's one of the most reliable big-animal encounters on the planet, running nearly every night of the year.
+
+This complete guide covers everything you need: the two manta sites and how to choose between them, what the tour is actually like minute by minute, 2026 costs, the rebooking guarantees that matter most, and the safety and etiquette rules that protect both you and the rays.`,
+      `**Is the Manta Ray Night Snorkel Worth It? (The Short Answer)**
+
+Yes — overwhelmingly. The Kona coast manta ray night snorkel is the single experience Big Island visitors rave about afterward, and it exists in reliably viewable form in only a handful of places on Earth. Operators report manta sightings on roughly 85–90% of nights, and most companies back that with a free rebook or discount if the rays don't show.
+
+The honest caveats: you'll share the site with other boats (this is a popular tour, not a wilderness encounter), sightings are never 100% guaranteed, and floating in dark open ocean isn't for everyone. If you're a non-swimmer or traveling with small kids, deck-viewing ride-along tickets (about $65–$75) deliver most of the show from the boat.
+
+Bottom line: if you're comfortable in the ocean, book it — near the start of your trip, so the free-repeat policy actually protects you. Everything you need to pick the right tour is below.`,
+      `**Meet the Kona Manta Rays**
+
+The stars of the show are reef manta rays (Mobula alfredi) — the smaller of the world's two manta species, though "smaller" is relative: the individuals that cruise Kona's feeding sites commonly span about 12 feet wingtip to wingtip, and the species tops out near 16 feet. They are harmless. Mantas have no stinger, no barb, and nothing to bite with — they're filter feeders straining microscopic plankton through their gills, and those famous barrel rolls are simply how they vacuum up dinner.
+
+What makes Kona special is the resident population. These mantas don't migrate; researchers have photo-identified hundreds of individuals off the Kona coast by the unique spot patterns on their bellies, and many are named regulars. The first manta ever cataloged here — a female called Lefty — has been returning to the same Keauhou feeding site since 1979. A 2023 genomic study confirmed that Hawaii Island's mantas form their own small, distinct population, separate from Maui Nui's — one more reason the etiquette rules below matter.
+
+Hawaii protects all rays in state waters year-round (there is no open season), and the entire encounter is built around observation only.`,
+      `**The Two Manta Sites: Manta Village vs. Manta Heaven**
+
+Every commercial manta night snorkel goes to one of two boat-accessible sites on the Kona coast — and your departure harbor decides which.
+
+**Manta Village (Keauhou Bay).** The original site, about six miles south of Kailua-Kona off Kaukalaelae Point. Mantas have gathered here since the 1970s, when the beachfront resort at Keauhou Bay (the former Sheraton, now the Outrigger Kona Resort) first lit up the shoreline and concentrated the plankton. It's shallower, more sheltered from swell, and the more beginner-friendly of the two sites. Boats departing Keauhou Bay come here — the ride is about five minutes.
+
+**Manta Heaven (Makako Bay).** Known as Garden Eel Cove by day, this site sits off the Kona airport, a 20–30 minute ride north from Honokohau Harbor. It's a bit deeper and more exposed to swell — and on a good night it draws larger aggregations, with locals reporting evenings of 20+ mantas at once.
+
+Both sites post sighting rates in the same high-80s-to-low-90s range, so don't stress the choice: pick by whichever harbor is closer to your hotel. Staying in Keauhou or points south? Book a Keauhou boat. In Kailua-Kona town or the Kohala resorts? Honokohau is closer.
+
+A third site — Manta Point in Kaunaoa Bay, off the Mauna Kea Beach Hotel — is closed to motorized vessels, so no tours go. But here's the insider freebie: the hotel's Manta Ray Point lookout shines lights into the bay after dark, drawing plankton and sometimes the mantas themselves. Non-guests can book dinner at the hotel's Manta restaurant and walk down to the lookout after — the only land-based manta viewing in Hawaii.`,
+      `**What the Tour Is Actually Like**
+
+Most trips run 1.5 to 2.5 hours dock to dock, with 30–45 minutes in the water. Here's the play-by-play:
+
+1. **Check in at the harbor** (Keauhou Bay or Honokohau Marina) just before sunset for the early tour — the sunset departure is the most popular, since you get a classic Kona sunset on the ride out. Later after-dark tours are often less crowded at the site.
+2. **Gear up:** mask, snorkel, fins, and a wetsuit top are included — take the wetsuit. Night water off Kona runs about 76°F in winter, and floating motionless gets chilly fast.
+3. **Short boat ride** to the manta site (5 minutes from Keauhou, 20–30 from Honokohau) with the safety and etiquette briefing en route.
+4. **In the water:** you paddle a few yards to a floating light board — a raft ringed with high-powered lights that attract plankton — grab the handles, and float face-down. Foam noodles under your ankles keep you horizontal. That's the whole job: hold on and watch.
+5. **The show:** as plankton concentrate in the light, mantas come up from the dark to feed, gliding and barrel-rolling inches below you for 30–45 minutes. Then it's back on the boat for snacks and hot cocoa on the ride home.
+
+You stay on the surface the entire time — no breath-hold diving, no swimming after rays. Guides are in the water with the group the whole time.
+
+**What to bring:** wear your swimsuit to the harbor, and pack a towel plus a warm, dry layer for the ride back — wind on wet skin is the coldest part of the night. If you're prone to motion sickness, take medication well before departure; floating face-down in gentle swell is a classic trigger. Leave valuables at the hotel, and if you want photos, ask about GoPro rentals when you book (no flash, ever).
+
+**Sunset tour or after-dark tour?** Both see the same mantas at the same sites. The sunset departure adds a golden-hour cruise along the Kona coast on the way out; later departures often mean fewer boats at the site and a more otherworldly feel in full darkness. Families with younger kids and nervous first-timers usually prefer the earlier trip.`,
+      `**Costs, Booking & the No-Sighting Guarantee**
+
+2026 prices run about $99–$139 per adult for a standard group snorkel, with most operators clustered near $120–$135 including all gear. Deck-only ride-along spots run roughly $65–$75. Premium and small-group boats reach about $175, and a no-motor Hawaiian double-hull canoe tour (six guests max) tops the range near $214. Kids' fares typically shave 15–20% off.
+
+The fine print that matters most: the no-sighting policy. Since mantas appear on roughly nine of ten nights, most operators offer a free repeat trip or a discount if your night comes up empty — but a free rebook is worthless on your last night in Hawaii. Book your manta snorkel for your first or second night on the island, leaving room to actually use the guarantee.
+
+Two more booking truths:
+
+- **Winter is high season.** December through April means peak demand — and bonus humpback whale sightings on the boat ride. Book one to two weeks ahead; small boats sell out first.
+- **Weather cancels.** Winter swells occasionally shut tours down, in which case operators rebook or refund. The calmest seas run May through October, but the mantas are here all year — there is no "manta season" to miss.
+
+One honest note on choosing a company: Hawaii doesn't regulate manta viewing, and the old voluntary operator "green list" was suspended in 2023. Vet your operator yourself — look for in-water guides, clear no-touch rules, and a published rebooking policy.`,
+      `**Safety, Rules & Responsible Viewing**
+
+Manta rays are genuinely harmless to humans — no stinger, no barb, and no interest in you beyond indifference. The rules exist to protect them (and the experience for everyone who comes after you):
+
+- **Never touch a manta ray.** Their skin carries a protective mucus coating that works like an immune system; a hand rubs it off and leaves the animal vulnerable to infection.
+- **Snorkelers stay on the surface; divers stay on the bottom.** The water column belongs to the mantas — no diving down, no chasing, no riding.
+- **Hold the board and stay horizontal.** Kicking feet can strike a ray passing beneath you.
+- **No flash photography,** and aim lights as instructed (snorkelers point theirs down).
+- **Follow the guides.** Crews can and do pull rule-breakers from the water.
+
+Who should skip the in-water version: anyone who can't swim roughly 25 yards unassisted (operators ask), kids under the operator's minimum age (typically 5–6), and travelers with serious back, heart, or pregnancy concerns — standard boat-tour cautions. For most people the real hurdle is mental: being in open ocean in the dark. If that's a hard no, the deck-viewing ticket or the Mauna Kea lookout gets you the mantas without the night swim.`,
+      `**Manta Ray Night Snorkel FAQ**
+
+**Is the manta ray night snorkel safe?** Yes, with a reputable operator. Manta rays have no stinger or barb and no interest in humans. You hold a floating light board the whole time with guides in the water. The real requirement is comfort in dark open ocean — expect to swim about 25 yards unassisted.
+
+**Are manta ray sightings guaranteed?** No — they're wild animals. Operators report success rates around 85–90%, and most offer a free repeat trip or a discount if no mantas appear. Book early in your stay so you can actually use the guarantee.
+
+**When is the best time of year to snorkel with manta rays in Kona?** Any time. Kona's reef mantas are year-round residents that feed at the light sites every month, with no seasonal pattern. May–October brings the calmest, warmest water; December–April is peak tourist season, so book ahead and know that winter swells occasionally force cancellations.
+
+**Can kids do the manta ray night snorkel?** Yes, if they swim confidently — most operators set minimum ages around 5–6 years. Younger or nervous kids can join on deck-viewing ride-along tickets (about $65–$75).
+
+**Snorkel or scuba — which is better?** Both watch the same feeding show: snorkelers float at the surface looking down, certified divers kneel on the sandy bottom looking up as mantas glide overhead. Snorkeling needs no certification and costs less; most first-timers should snorkel.
+
+**How cold is the water, and do I need a wetsuit?** Kona's ocean runs about 76°F in winter up to 82°F in summer — comfortable for swimming, but you're floating still for 30–45 minutes in the dark, so yes, wear the wetsuit top (it's included in the tour price). A hot drink on the boat ride home never hurts either.
+
+**Can you see manta rays without a tour?** Not by swimming — heading out on your own is unsafe and disruptive to the tours. The one land-based option is the Manta Ray Point lookout at the Mauna Kea Beach Hotel, where lights draw plankton (and often mantas) into Kaunaoa Bay after dark; non-guests typically pair it with dinner at the hotel's Manta restaurant.`,
+      `**Sources:**
+• NOAA — Recommended Practices for Night Viewing Manta Rays (noaa.gov)
+• Hawaii DLNR Division of Aquatic Resources — Ray Protections in State Waters (dlnr.hawaii.gov)
+• Manta Trust — Reef Manta Ray (Mobula alfredi) Species Guide (mantatrust.org)
+• GoHawaii (Hawaii Tourism Authority) — Big Island Experiences (gohawaii.com)
+• Love Big Island — Manta Ray Night Snorkel & Dive Guide (lovebigisland.com)
+• The Hawaii Vacation Guide — Manta Ray Snorkeling in Hawaii (thehawaiivacationguide.com)`,
+    ],
+  },
 ];
 
 export const featuredBlogIds = [
+  "manta-ray-night-snorkel-big-island",
   "new-years-sunrise-hawaii",
   "december-hawaii-guide",
   "oahu-holiday-events",
-  "maui-vs-oahu",
 ];
 
 // Future blog schedule (2 per month, 1st and 15th)
@@ -2422,7 +2523,6 @@ export const futureBlogSchedule = [
   { date: "October 15, 2026", topic: "Best Coffee Shops Near Trails" },
   { date: "November 1, 2026", topic: "Oahu's Best Kept Secret Beaches" },
   { date: "November 15, 2026", topic: "Trail Running on Oahu" },
-  { date: "January 1, 2027", topic: "Manta Ray Night Snorkel: Big Island Guide" },
   { date: "February 1, 2027", topic: "Best Winter Hikes on Oahu" },
   { date: "March 1, 2027", topic: "Spring Break in Hawaii: Best Beaches & Hikes" },
   { date: "March 15, 2027", topic: "Best Tide Pools on Oahu" },
@@ -2431,4 +2531,5 @@ export const futureBlogSchedule = [
   { date: "May 1, 2027", topic: "Best Beginner Snorkeling on Maui" },
   { date: "May 15, 2027", topic: "Best Sunset Spots in Hawaii: Beaches & Lookouts" },
   { date: "June 1, 2027", topic: "Best Shady Summer Hikes on Oahu" },
+  { date: "June 15, 2027", topic: "Best Beach Camping in Hawaii: Permits & Top Spots" },
 ];
