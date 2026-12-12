@@ -2509,20 +2509,115 @@ Who should skip the in-water version: anyone who can't swim roughly 25 yards una
 • The Hawaii Vacation Guide — Manta Ray Snorkeling in Hawaii (thehawaiivacationguide.com)`,
     ],
   },
+  {
+    id: "january-hawaii-guide",
+    title: "January in Hawaii: Weather, Whales & Best Things to Do",
+    excerpt: "Is January a good time to visit Hawaii? Yes — peak whale season, epic surf, and the year's best travel deals after New Year's. Your 2027 guide.",
+    category: "Beaches",
+    author: "Beaches & Hikes",
+    date: "December 11, 2026",
+    readTime: "10 min read",
+    image: "/images/blog/january-hawaii-guide.jpg",
+    tags: ["January in Hawaii", "Hawaii Travel", "Oahu", "Maui", "Kauai", "Big Island", "Whale Watching", "Winter Surf", "Hawaii Events"],
+    content: [
+      `January in Hawaii is the month the islands have almost to themselves. The holiday crowds fly home in the first few days of the year, hotel rates tumble right behind them — and that is exactly when the main event arrives: more humpback whales than anywhere else on Earth, stacking into the warm shallows to breed, calve, and nurse while North Shore surf thunders at its winter best.
+
+This complete January in Hawaii guide covers everything you need to plan a 2027 trip: island-by-island weather, why January is the single best month for whale watching, what's happening on the big-wave front, the month's headline events (including a brand-new chapter for Hawaii golf), and how to time your dates for the cheapest stretch of the entire year.`,
+      `**Is January a Good Time to Visit Hawaii? (The Short Answer)**
+
+Yes — January is one of the best months to visit Hawaii, and for two very different kinds of travelers. Wildlife lovers get the peak of humpback whale season: NOAA identifies January through March as the months of highest whale abundance in Hawaiian waters, and by mid-January sightings are so reliable that many boat tours guarantee them. Budget travelers get the opposite gift: from about January 4 onward, the islands slide into the lowest-priced, least-crowded stretch of the year.
+
+The honest caveats are rain and surf. January sits in Hawaii's wet season, though leeward resort areas — Waikiki, Ka'anapali, Wailea, Poipu, Kona — average only around 2 inches for the month, mostly in brief passing showers. And the same winter swells that make the North Shore spectacular make its beaches dangerous for swimming; the calm water is on the south and west shores.
+
+Bottom line: skip January 1–3 (still peak holiday pricing) and aim for January 4 through early February — peak whales, big-wave drama, and the best travel deals of 2027 all at once.`,
+      `**January Weather in Hawaii: Island by Island**
+
+January is statistically Hawaii's coolest month — which still means beach weather. Expect daytime highs around 78–81°F, nights in the mid-to-upper 60s, and ocean temperatures near 76°F. Days are short by tropical standards (sunrise around 7:10 AM, sunset near 6:10 PM in mid-January), so front-load your beach time.
+
+- **Oahu (Waikiki/Honolulu):** Highs around 80°F, nights 65–68°F. Leeward Honolulu averages only about 2 inches of January rain, falling mostly as passing showers. The windward side (Kailua, Kaneohe) and the North Shore see more.
+- **Maui (Ka'anapali/Wailea):** Among the driest places in the state even in January. Hana and the north shore get real rain — which is exactly what makes the Road to Hana's waterfalls thunder this time of year. Haleakala summit can sit near freezing at sunrise; pack layers.
+- **Kauai:** The wettest main island, and January is its greenest season. Base yourself in Poipu on the sunny south shore; the north shore (Hanalei, Princeville) is lush, showery, and spectacular between storms.
+- **Big Island (Kona/Hilo):** Kona is famously dry and warm, with highs in the low 80s and excellent winter snorkeling at Kealakekua Bay. Hilo leans into its reputation as one of America's rainiest cities. Mauna Kea often wears snow — yes, you can photograph snow and palm trees on the same day.
+
+Pack a light rain jacket for windward day trips and a real fleece if a Haleakala or Mauna Kea sunrise is on your list. Hurricane season (June–November) is long over, so tropical cyclone risk is essentially zero — but UV stays high all winter, and reef-safe mineral sunscreen is required by state law anyway, so bring plenty.
+
+**Jellyfish note for January 2027:** box jellyfish arrive on Oahu's south shores 8–10 days after each full moon. With full moons on December 23–24 and January 22, the watch windows are roughly December 31–January 3 and January 30–February 1 — check lifeguard warning signs at Waikiki and Ala Moana before swimming.`,
+      `**Peak Whale Season: January Is THE Month**
+
+If whale watching is on your list at all, January is when you come. NOAA's Hawaiian Islands Humpback Whale National Marine Sanctuary puts peak humpback abundance squarely in January through March, with as many as 12,000 whales — more than half the entire North Pacific population — migrating more than 3,000 miles from Alaska to breed, give birth, and nurse in Hawaii's warm, shallow water.
+
+The densest winter concentration on Earth is the Auau Channel between Maui, Lanai, and Molokai — a protected nursery where mothers teach newborn calves to breathe, dive, and breach. If whales are your priority, Maui in January is the single best bet in the state, and Ka'anapali's beachfront doubles as a whale-watching deck. Breaches get so frequent that locals barely look up — visitors always do.
+
+Free shore-based spotting is excellent on every island: the paved Makapuu Lighthouse trail on Oahu, anywhere along Ka'anapali Beach or the Wailea coastal path on Maui, the Kohala coast lookouts on the Big Island, and Kilauea Point on Kauai. Two-hour whale-watch catamaran trips run roughly $50–$100+ per person, and in January most reputable operators guarantee sightings.
+
+**Do it like a scientist:** on Saturday, January 30, 2027, the sanctuary's free Sanctuary Ocean Count runs 8 AM–noon at shore sites on Oahu, Kauai, and the Big Island — visitors are welcome to register and tally whales alongside researchers (oceancount.org). The Pacific Whale Foundation's Great Whale Count runs the same morning on Maui.
+
+Remember the rules: federal law requires boats, swimmers, paddlers, and drones to stay at least 100 yards from humpbacks (1,000 feet for aircraft). If you spot an entangled or injured whale, call NOAA's 24-hour hotline at 888-256-9840 — do not approach.`,
+      `**Big-Wave Season Rolls On: North Shore Surf in January**
+
+January keeps the North Pacific swell machine running: waves of 10–25+ feet pound the north shores of Oahu, Maui, and Kauai, and the world's best surfers stick around all month.
+
+The watch everyone is on: the Eddie Aikau Big Wave Invitational at Waimea Bay, whose holding period runs through early March 2027. The Eddie runs on one day only — and only when Waimea sustains genuine 40-foot faces, which has happened just 11 times since 1984. If the words "The Eddie is ON" go out, drop everything and expect island-wide gridlock. Worth it.
+
+Contest fans also get the Da Hui Backdoor Shootout at Pipeline (its window runs early-to-mid January) and the Lexus Pipe Challenger window opening in late January — free to watch from the sand at Ehukai Beach Park. Check World Surf League channels each morning for the daily ON/OFF call, arrive before 8 AM for parking, and bring binoculars.
+
+Safety is not optional in January: north-shore beaches with 20-foot surf are for watching, not swimming. For swimming and snorkeling, stick to the leeward south and west shores — Waikiki, Ka'anapali, Wailea, Poipu, and Kona stay calm and clear all winter.`,
+      `**January 2027 Events: Golf History, Marathons & Whale Counts**
+
+- **New Year's Day (statewide, Friday, January 1):** Beach picnics and first-hike-of-the-year traditions. Catching the first sunrise is a beloved local ritual — our New Year's sunrise guide covers the 8 best spots statewide.
+- **Sony Championship Hawaii (Oahu, January 11–16):** A new era for Hawaii golf. After 56 years, the PGA Tour's Sony Open ended in 2026 — but pro golf survives at Waialae Country Club as this new PGA Tour Champions event, with tournament rounds January 14–16 televised on Golf Channel and a $3 million purse. (The Sentry, formerly at Kapalua on Maui, moved to Torrey Pines for 2027.)
+- **Maui Oceanfront Marathon (Maui, Sunday, January 17):** A Boston-qualifying point-to-point race from The Shops at Wailea up the coast toward Lahaina, with half-marathon and 5K options — entry runs about $175. Even spectating is scenic: the course doubles as a whale-watching corridor.
+- **Martin Luther King Jr. Day (Monday, January 18):** Parades and community service events statewide; expect a modest long-weekend bump at beaches and attractions.
+- **Mitsubishi Electric Championship at Hualalai (Big Island, January 21–23):** The Champions tour's traditional season opener on the Kohala Coast — Hawaii hosts back-to-back pro golf weeks in 2027.
+- **Sanctuary Ocean Count (Oahu, Kauai & Big Island, Saturday, January 30):** Free citizen-science whale counting, 8 AM–noon; Maui's Great Whale Count runs the same morning.`,
+      `**January Costs & Crowds: The Post-Holiday Sweet Spot**
+
+January in Hawaii is two different trips depending on your dates.
+
+**January 1–3 — the expensive tail.** New Year's week visitors are still in town; hotels, luaus, and rental cars hold holiday pricing. If your trip includes these nights, expect premium rates and limited availability.
+
+**January 4 onward — the value window.** This is the insider secret: the stretch from after New Year's through early February is the cheapest, quietest period on Hawaii's entire calendar. Hotels fall back to or below annual averages — statewide hotel rates have recently run in the high $300s per night per Hawaii DBEDT data, roughly $270–310 on Oahu and $540–580 on Maui — airfare often dips for mid-January departures, and tours, cars, and restaurants become bookable on reasonable notice again.
+
+The two wrinkles: MLK weekend (January 16–18) brings a modest mainland-visitor bump, and Maui's whale tours still sell out days ahead in peak season — book those first, along with any luau. The next real price spike isn't until Presidents' week in mid-February, which makes mid-January through the first week of February the smart traveler's 2027 window: peak whales, peak surf, bottom-of-the-year prices.`,
+      `**January in Hawaii FAQ**
+
+**Is January a good month to go to Hawaii?** Yes. Warm beach weather (highs near 80°F, ocean around 76°F), the peak of humpback whale season, huge North Shore surf, and the cheapest prices of the year after January 3 make it one of the best months to visit.
+
+**What is the weather like in Hawaii in January?** January is Hawaii's coolest month — still shorts weather. Expect highs of 78–81°F, nights in the mid-to-upper 60s, and ocean temps near 76°F. It's the wet season, but leeward resort areas average only about 2 inches of rain, mostly brief showers.
+
+**Can you swim and snorkel in Hawaii in January?** Yes — on the south and west shores. Waikiki, Ka'anapali, Wailea, Poipu, and Kona stay calm all winter. North shores get dangerous 10–25+ foot surf and are for watching only.
+
+**Can you see whales in Hawaii in January?** Absolutely — NOAA identifies January through March as peak season, with up to 12,000 humpbacks in Hawaiian waters. Maui's Auau Channel is the world's densest winter whale habitat, and most January boat tours guarantee sightings.
+
+**Is Hawaii expensive in January?** Only January 1–3. From January 4 through early February, Hawaii posts its lowest hotel and airfare prices of the year — Oahu hotels average around $270–310, versus holiday premiums of 30–60% above normal.
+
+**Which Hawaiian island is best in January?** Maui for whales, Oahu for events and golf (the new Sony Championship runs January 11–16), the Big Island's Kona coast for the driest weather, and Kauai's Poipu side for lush scenery with reliable sun.
+
+**Does it rain a lot in Hawaii in January?** It depends entirely on which side of the island you're on. Windward coasts (Hilo, Hanalei, Hana) are genuinely wet; leeward resort areas get brief passing showers and plenty of sun. Choose a leeward base and rain rarely affects a January trip.`,
+      `**Sources:**
+• NOAA Hawaiian Islands Humpback Whale National Marine Sanctuary — Peak Season, Viewing Rules & Ocean Count (hawaiihumpbackwhale.noaa.gov)
+• NOAA National Weather Service Honolulu — Hawaii Climate & Rainfall Patterns (weather.gov)
+• GoHawaii (Hawaii Tourism Authority) — Weather & Island Guides (gohawaii.com)
+• Hawaii DBEDT — Visitor Arrivals & Hotel Performance Reports (dbedt.hawaii.gov)
+• PGA TOUR Champions — Sony Championship Hawaii at Waialae, January 2027 (pgatour.com)
+• Sony Group — Sony Championship Hawaii Tournament Announcement (sony.com)
+• Maui Oceanfront Marathon — 2027 Race Details (mauioceanfrontmarathon.com)`,
+    ],
+  },
 ];
 
 export const featuredBlogIds = [
+  "january-hawaii-guide",
   "manta-ray-night-snorkel-big-island",
   "new-years-sunrise-hawaii",
   "december-hawaii-guide",
-  "oahu-holiday-events",
 ];
 
 // Future blog schedule (2 per month, 1st and 15th)
 export const futureBlogSchedule = [
-  { date: "October 15, 2026", topic: "Best Coffee Shops Near Trails" },
-  { date: "November 1, 2026", topic: "Oahu's Best Kept Secret Beaches" },
-  { date: "November 15, 2026", topic: "Trail Running on Oahu" },
+  { date: "July 1, 2027", topic: "Best Coffee Shops Near Trails" },
+  { date: "February 15, 2027", topic: "Oahu's Best Kept Secret Beaches" },
+  { date: "January 15, 2027", topic: "Trail Running on Oahu" },
   { date: "February 1, 2027", topic: "Best Winter Hikes on Oahu" },
   { date: "March 1, 2027", topic: "Spring Break in Hawaii: Best Beaches & Hikes" },
   { date: "March 15, 2027", topic: "Best Tide Pools on Oahu" },
@@ -2532,4 +2627,5 @@ export const futureBlogSchedule = [
   { date: "May 15, 2027", topic: "Best Sunset Spots in Hawaii: Beaches & Lookouts" },
   { date: "June 1, 2027", topic: "Best Shady Summer Hikes on Oahu" },
   { date: "June 15, 2027", topic: "Best Beach Camping in Hawaii: Permits & Top Spots" },
+  { date: "July 15, 2027", topic: "Big Island's Best Black Sand Beaches" },
 ];
