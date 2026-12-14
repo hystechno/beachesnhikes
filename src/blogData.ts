@@ -2604,13 +2604,145 @@ The two wrinkles: MLK weekend (January 16–18) brings a modest mainland-visitor
 • Maui Oceanfront Marathon — 2027 Race Details (mauioceanfrontmarathon.com)`,
     ],
   },
+  {
+    id: "oahu-winter-hikes",
+    title: "Best Winter Hikes on Oahu: 8 Trails for Winter 2026-27",
+    excerpt: "Winter is the best hiking season on Oahu — cooler temps, full waterfalls, whales from the trail & nesting albatross. 8 winter hikes with fees & tips.",
+    category: "Hiking",
+    author: "Beaches & Hikes",
+    date: "December 14, 2026",
+    readTime: "11 min read",
+    image: "/images/blog/oahu-winter-hikes.jpg",
+    tags: ["Winter Hiking", "Oahu Hikes", "Diamond Head", "Waterfalls", "Whale Watching", "Kaena Point", "Hawaii Travel", "Family Hikes"],
+    content: [
+      `Ask a local when Oahu's trails are at their best and you will not hear "summer." From December through February, the island's relentless trade-wind heat breaks into 65–80°F hiking weather, the Ko'olau waterfalls roar at full flow, humpback whales breach within binocular range of the coastal trails, and thousands of Laysan albatross nest at Kaena Point — a wildlife show you can only catch in winter.
+
+These are the 8 best winter hikes on Oahu for the 2026–27 season: what makes each trail better right now, exactly what it costs, where to park, and the mud-and-rain tricks that keep a winter hike fun instead of miserable. Whether you have one free morning in Waikiki or a full week on the island, there is a winter trail here with your name on it.`,
+      `**Are Winter Hikes on Oahu Worth It? (The Short Answer)**
+
+Yes — winter is arguably the single best season for hiking on Oahu. Daytime highs drop into the comfortable upper 70s, humidity eases, and the trails that feel like a sauna in July become genuinely pleasant in January. Three bonuses only exist in winter: waterfalls like Manoa and Waimea run at peak flow, humpback whales are visible from elevated coastal trails (Makapuu is the standout), and Kaena Point's albatross colony is sitting on eggs, with chicks hatching in January and February.
+
+The trade-offs are mud and rain. Oahu's wet season runs roughly November through March, and leeward trails (Diamond Head, Koko Head, Kaena Point) stay mostly dry while windward and valley trails (Manoa Falls, Aiea Loop) can be slick after storms. Start early — the sun sets around 6:00–6:15 PM in midwinter — check the forecast the morning of your hike, and avoid narrow ridge trails for a day or two after heavy rain. Do that, and winter hiking on Oahu is not just worth it; it is the local's favorite season to be on the trail.`,
+      `**Why Winter Is Oahu's Secret Hiking Season**
+
+Summer hiking on Oahu means 85°F heat, direct sun on exposed ridgelines, and waterfalls reduced to a trickle by August. Winter flips the script. Temperatures on the leeward coast settle into the mid-60s to upper 70s — ideal for sustained climbs like Koko Head and Diamond Head that are punishing in August. Rainfall does increase, but it falls mostly on windward slopes and overnight; leeward Honolulu averages only about 2 inches of rain even in January, typically in passing showers.
+
+Winter is also when Oahu's trails turn into wildlife viewing platforms. NOAA's Hawaiian Islands Humpback Whale National Marine Sanctuary puts peak whale abundance in January through March, and several of the best whale-watching lookouts in the state are reached by hiking trail rather than boat. Meanwhile, at Kaena Point Natural Area Reserve, Laysan albatross — the mōlī — nest from November through July behind a predator-proof fence, one of the only places on Earth you can walk to a major albatross colony.
+
+One more practical bonus: winter is shoulder season outside the holidays, so popular trails are less crowded and, for the handful of paid experiences like Diamond Head and Waimea Valley, reservations are easier to land than in summer. Just note the holiday exceptions — Diamond Head is closed Christmas Day and New Year's Day, and Waimea Valley is closed Christmas Day.`,
+      `**1. Diamond Head Summit Trail — The Icon, Minus the Heat**
+
+Distance: 1.6 miles round trip | Elevation: 560 ft | Time: 1.5–2 hours | Cost: $5/person + $10/vehicle (non-residents)
+
+Oahu's most famous hike is a different experience in winter. The exposed crater trail that bakes at 90°F by 10 AM in summer stays comfortable through midday from December to February, and the low winter sun paints Waikiki in golden light from the 761-foot summit. The route packs in a 225-foot tunnel, WWII bunkers, and the famous 99-step staircase, all inside a 1.6-mile round trip.
+
+**Reservations are required for non-residents** — book up to 30 days ahead at gostateparks.hawaii.gov and arrive within your 2-hour entry window with the QR code ready. Entry is $5 per person (kids 3 and under free) plus $10 per vehicle to park inside the crater; credit cards only. Hawaii residents enter free with ID and skip the reservation.
+
+**Hours:** 6:00 AM–6:00 PM daily, last entry 4:30 PM. **Closed Christmas Day and New Year's Day.** Winter tip: the first 6:00 AM slot now means a pre-dawn start (sunrise is around 7:10 AM in late December), so bring a phone light — and you'll summit right as the sun breaks over the Pacific.`,
+      `**2. Makapuu Point Lighthouse Trail — Whale Watching from a Paved Path**
+
+Distance: 2 miles round trip | Elevation: ~500 ft | Time: 1–1.5 hours | Cost: Free
+
+If you only do one coastal hike this winter, make it Makapuu. The wide, fully paved trail climbs Oahu's southeastern tip to a lookout above the 1909 red-roofed lighthouse, with views over the Kaiwi Channel toward Molokai — and from December through May, the water below is humpback whale highway. On a calm winter morning you can count spouts every few minutes from the summit overlook, no boat ticket required. The Makapuu lookout is one of the official Sanctuary Ocean Count sites, where volunteers tally whales for NOAA each season.
+
+There is no shade and no water on the trail, so even in winter start before 9 AM and bring a hat and at least 16 oz of water per person. Binoculars make the whale show dramatically better. Tide pools below the trail tempt many hikers down a steep, unofficial path — skip it in winter, when big east swells make the rocks genuinely dangerous.
+
+**Parking:** Free lot at the trailhead off Kalanianaole Highway (Hawaii Kai side); it fills by mid-morning on weekends. **Hours:** Sunrise to sunset, year-round. Stroller-friendly, and one of the best winter hikes on Oahu for families.`,
+      `**3. Manoa Falls Trail — The Waterfall at Full Roar**
+
+Distance: 1.6 miles round trip | Elevation: ~800 ft of gentle climbing | Time: 1–1.5 hours | Cost: Free ($7 parking)
+
+Summer visitors sometimes reach the 150-foot Manoa Falls to find a disappointing trickle. Winter hikers get the real thing: after a run of wet-season storms, the falls thunder down the mossy cliff at full flow, misting the bamboo and banyan rainforest that made this valley a Jurassic Park filming location. The 1.6-mile round trip is flat enough for kids and casual hikers, and the deep valley shade keeps it cool even at midday.
+
+Winter means mud — Manoa is one of the wettest valleys on Oahu, and the trail can be a slick of roots and red clay after rain. Wear shoes you do not mind ruining, and check the DLNR Nā Ala Hele page before driving up; the state occasionally closes the trail for maintenance. Never swim in the pool: falling rocks and leptospirosis bacteria are real risks, and it is prohibited.
+
+**Getting there:** End of Manoa Road, about 15 minutes from Waikiki. The Paradise Park lot at the trailhead charges $7 per car (resident and military discounts); limited free street parking exists farther down the road. Restrooms at the trailhead. Go before 9 AM to beat the tour groups.`,
+      `**4. Kaena Point — Nesting Albatross at the Edge of the Island**
+
+Distance: ~5 miles round trip | Elevation: Minimal | Time: 2.5–3.5 hours | Cost: Free
+
+Winter's most unique Oahu hike is also its wildest. Kaena Point, the remote western tip of the island, is reachable only on foot — and from November through July it hosts one of the world's most accessible Laysan albatross colonies. The great seabirds nest right beside the trail inside a 59-acre predator-proof fence (the first of its kind in the US), with 100+ nests in recent seasons. Eggs laid in November and December hatch in January and February, which means midwinter hikers can watch fluffy chicks and courtship dances a few feet off the path. Hawaiian monk seals haul out on the shoreline rocks year-round, and winter swells send 20-foot surf crashing against the point's lava shelf.
+
+The hike itself is an easy, mostly flat 2.5 miles each way over an old dirt road — but "kaena" means "the heat," and there is zero shade and zero water. Start by 8 AM, carry at least a liter per person, and give the birds, seals, and nests a wide berth (stay on the trail, 10+ feet from wildlife).
+
+**Important for winter 2026–27:** check the DLNR Kaena Point State Park page before you go. As of late 2026, the Waianae-side (Keawa'ula/Yokohama) trail was closed for storm damage, with the park partially reopened and foot access shifting to the Mokule'ia (North Shore) side; vehicle access is permit-only. Conditions change — verify the current status and plan your approach side accordingly.`,
+      `**5. Lanikai Pillbox (Kaiwa Ridge) — Winter Sunrise, Zero Sweat**
+
+Distance: ~1.8 miles round trip | Elevation: ~600 ft | Time: 1–1.5 hours | Cost: Free
+
+The Pillbox hike above Lanikai Beach is Oahu's sunrise classic, and winter is its forgiving season: the steep, rutted climb to two WWII observation bunkers is far more pleasant at 70°F than in August's heat, and the muddy sections that make the trail sketchy in summer are usually firmer between winter cold fronts. From the second pillbox, the Mokulua Islands float in a sea of turquoise below while the Ko'olau range glows green behind you — one of the most photographed views in Hawaii.
+
+In midwinter, sunrise is around 7:05–7:10 AM, so a 6:30 AM start gets you to the first pillbox for first light without the 5 AM alarm the summer sun demands. Bring a headlamp for the early sections, wear shoes with real grip (the first 10 minutes are the steepest and can be slick after overnight showers), and continue to the second pillbox for the best 180-degree panorama.
+
+**Parking:** No trailhead lot — park respectfully on residential streets near Kaelepulu Drive and Mokulua Drive in Lanikai; never block driveways. There are no facilities. Pair it with a post-hike breakfast in Kailua town, 5 minutes away.`,
+      `**6. Koko Head Crater Stairs — Winter's Ultimate Cardio**
+
+Distance: ~1.8 miles round trip | Elevation: ~1,000 ft via 1,048 steps | Time: 1–2 hours | Cost: Free
+
+Koko Head is not really a hike — it is 1,048 old railway ties climbing straight up the side of a volcanic crater, a leg-burner that locals treat as an outdoor gym. In summer, the unshaded incline is brutal and occasionally dangerous; in winter, it becomes the most satisfying workout hike on the island. Cool morning air, golden light over Hanauma Bay, and a summit panorama stretching from Diamond Head to Makapuu — plus, on calm winter days, humpback spouts offshore to the east.
+
+Start before sunrise (a headlamp helps) or in the late afternoon to avoid the midday sun; there is no water and no shade on the stairs. The famous "bridge" section — a stretch where the ties span a gap with open air below — has a bypass trail around it for anyone uncomfortable with heights. Descend slowly; most injuries here happen on the way down.
+
+**Getting there:** Free parking at Koko Head District Park (423 Kaumakani St, Hawaii Kai); the trailhead is behind the baseball fields. Restrooms at the park. Bring at least a liter of water even in winter — 1,048 steps is still 1,048 steps.`,
+      `**7. Waimea Falls (Waimea Valley) — Paved Jungle Walk, Winter Swim**
+
+Distance: 1.5 miles round trip (paved) | Elevation: Minimal | Time: 1.5–3 hours | Cost: $26 adults
+
+The easiest "hike" on this list doubles as one of winter's best family outings. Waimea Valley's paved botanical-garden path winds three-quarters of a mile through 60 themed gardens and Hawaiian cultural sites to a 45-foot waterfall — and unlike Manoa, you can actually swim here. Winter rains keep Waihi Falls at its most powerful, and when lifeguards give the green light, swimmers can float in the 30-foot-deep pool beneath it (life jackets required, provided free). Swimming is assessed daily based on weather and water conditions — call (808) 638-7766 after 9 AM for the day's status before making the drive.
+
+Admission is $26 adults, $20 seniors/students, $18 children 4–12, with kamaaina and military discounts; a shuttle to the falls runs $10 one-way for tired legs. **Winter hours:** December — open daily 9 AM–4 PM (closed Christmas Day); January–February — Tuesday–Sunday 9 AM–4 PM, closed Mondays. Free parking at 59-864 Kamehameha Hwy, Haleiwa. Pair it with a North Shore morning: big-wave watching at Waimea Bay is right across the highway.`,
+      `**8. Aiea Loop Trail — Cool Canopy and a WWII Bomber Wreck**
+
+Distance: 4.8-mile loop | Elevation: ~900 ft | Time: 2–3 hours | Cost: Free
+
+When you want a longer winter hike without the mud-fest of the windward valleys, Aiea Loop is the pick. The 4.8-mile loop contours the ridges above Pearl Harbor through groves of eucalyptus, Cook pine, and strawberry guava, with elevated views over Halawa Valley and the H-3 freeway's famous tunnels. High on the ridge sits the wreckage of a B-24 bomber that crashed in 1944 — a haunting, fascinating landmark that history-minded kids love.
+
+At roughly 1,000 feet of elevation, the forest stays cool even at midday, and in winter the ridge can slip into the clouds, turning the loop into a misty, atmospheric walk. Sections get muddy after rain (roots are the main hazard), but it drains far better than Manoa. The trail is well marked, making it a good step up for hikers ready to go beyond the 2-mile classics.
+
+**Getting there:** Free parking and restrooms at Keaiwa Heiau State Recreation Area, at the top of Aiea Heights Drive. Picnic tables near the trailhead make it an easy half-day outing. Dogs allowed on leash — one of the few Oahu trails where they are welcome.`,
+      `**Winter Hiking Tips for Oahu: Mud, Rain & Daylight**
+
+**Check conditions before you go.** The DLNR Nā Ala Hele trail status page (hawaiitrails.hawaii.gov) and the National Weather Service Honolulu forecast (weather.gov/hfo) are your two pre-hike stops. Postpone ridge hikes after heavy rain — flash floods and landslides are rare but real, and muddy ridgelines are how rescues happen.
+
+**Dress for the season.** Quick-dry layers, a light rain shell, and trail shoes with aggressive tread beat cotton and sneakers every time. Winter summit winds at Diamond Head, Koko Head, and Kaena Point can feel 10–15°F cooler than the beach.
+
+**Respect the daylight.** Midwinter sunset on Oahu is around 6:00–6:15 PM, and trail darkness comes fast under a forest canopy. Start long hikes by early afternoon at the latest, and carry a headlamp from November through February.
+
+**Hydrate anyway.** Cool air tricks hikers into under-drinking. Carry at least 16–32 oz per person on short trails and a full liter on Kaena Point, Aiea Loop, or Koko Head.
+
+**Mind the mud rules.** If a trail is soaked, pick another one — hiking saturated trails causes the erosion that gets them closed. Wash shoes and gear before and after hiking to avoid spreading rapid ohia death and invasive seeds between valleys. And reef-safe sunscreen still matters: winter UV on Oahu stays high, and exposed trails like Makapuu and Kaena Point have no shade at all.`,
+      `**Oahu Winter Hiking FAQ**
+
+**Can you hike in Hawaii in the winter?** Absolutely — winter (December–February) is one of the best hiking seasons on Oahu. Temperatures drop to a comfortable 65–80°F, waterfalls run at full flow, and whale watching comes free from elevated coastal trails. Just plan around mud after storms and the early 6 PM sunset.
+
+**What is the best winter hike on Oahu?** For most visitors, Makapuu Point Lighthouse Trail — paved, free, easy, and the island's best land-based whale watching from December through May. For a bigger adventure, Kaena Point's nesting albatross colony is a once-in-a-lifetime winter-only sight.
+
+**Do you need reservations for Oahu hikes?** Only Diamond Head requires them: non-residents must book up to 30 days ahead at gostateparks.hawaii.gov ($5/person plus $10/vehicle). All other trails on this list are free with no reservation; Waimea Valley charges admission ($26 adults) at the gate or online.
+
+**Is it safe to hike Oahu after rain?** Give trails 24–48 hours to drain after heavy rain, and avoid narrow ridgelines and stream crossings entirely during and right after storms. Check DLNR's Nā Ala Hele page for closures — the state shuts trails like Manoa Falls for maintenance or hazardous conditions.
+
+**What should I wear hiking in Hawaii in winter?** Quick-dry clothing, trail shoes with grip, and a light rain jacket. Add a warm layer for sunrise summits — pre-dawn temperatures at elevation can dip into the low 60s with wind chill.
+
+**When is the best time of day to hike in winter?** Early morning. You'll get firmer trail conditions, easier parking, cooler air, and a safe buffer before the 6 PM sunset. Sunrise hikes (Diamond Head's 6 AM slot, Lanikai Pillbox, Koko Head) are spectacular in winter — just bring a light.
+
+**Can you swim at Oahu waterfalls in winter?** Only at Waimea Falls, where swimming is lifeguarded and conditions-dependent — call (808) 638-7766 after 9 AM for the daily status. Never swim at Manoa Falls (falling rocks, leptospirosis) or enter flood-swollen streams anywhere on the island.`,
+      `**Sources:**
+• Hawaii DLNR Division of State Parks — Diamond Head State Monument Reservations & Hours (dlnr.hawaii.gov, gostateparks.hawaii.gov)
+• Hawaii DLNR Nā Ala Hele Trail & Access Program — Trail Status & Closures (hawaiitrails.hawaii.gov)
+• Hawaii DLNR Division of State Parks — Kaena Point State Park Updates (dlnr.hawaii.gov)
+• Pacific Rim Conservation — Kaena Point Albatross Colony (pacificrimconservation.org)
+• Waimea Valley — 2026 Admission, Hours & Waterfall Swim Status (waimeavalley.net)
+• NOAA National Weather Service Honolulu — Oahu Winter Climate (weather.gov)
+• GoHawaii (Hawaii Tourism Authority) — Oahu Hiking & Activities (gohawaii.com)`,
+    ],
+  },
 ];
 
 export const featuredBlogIds = [
+  "oahu-winter-hikes",
   "january-hawaii-guide",
   "manta-ray-night-snorkel-big-island",
   "new-years-sunrise-hawaii",
-  "december-hawaii-guide",
 ];
 
 // Future blog schedule (2 per month, 1st and 15th)
@@ -2618,7 +2750,6 @@ export const futureBlogSchedule = [
   { date: "July 1, 2027", topic: "Best Coffee Shops Near Trails" },
   { date: "February 15, 2027", topic: "Oahu's Best Kept Secret Beaches" },
   { date: "January 15, 2027", topic: "Trail Running on Oahu" },
-  { date: "February 1, 2027", topic: "Best Winter Hikes on Oahu" },
   { date: "March 1, 2027", topic: "Spring Break in Hawaii: Best Beaches & Hikes" },
   { date: "March 15, 2027", topic: "Best Tide Pools on Oahu" },
   { date: "April 1, 2027", topic: "Kauai's Best Beginner Hikes" },
@@ -2628,4 +2759,5 @@ export const futureBlogSchedule = [
   { date: "June 1, 2027", topic: "Best Shady Summer Hikes on Oahu" },
   { date: "June 15, 2027", topic: "Best Beach Camping in Hawaii: Permits & Top Spots" },
   { date: "July 15, 2027", topic: "Big Island's Best Black Sand Beaches" },
+  { date: "August 1, 2027", topic: "Best Snorkel Spots for Beginners on Kauai" },
 ];
