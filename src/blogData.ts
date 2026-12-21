@@ -2736,13 +2736,114 @@ At roughly 1,000 feet of elevation, the forest stays cool even at midday, and in
 • GoHawaii (Hawaii Tourism Authority) — Oahu Hiking & Activities (gohawaii.com)`,
     ],
   },
+  {
+    id: "maui-whale-watching-guide",
+    title: "Whale Watching on Maui: Best Spots, Tours & Season Guide",
+    excerpt: "Whale watching on Maui peaks January–March in the Auau Channel. Best shore lookouts, top tours from Maalaea & Lahaina, costs, and 2026-27 tips.",
+    category: "Beaches",
+    author: "Beaches & Hikes",
+    date: "December 21, 2026",
+    readTime: "11 min read",
+    image: "/images/blog/maui-whale-watching-guide.jpg",
+    tags: ["Maui", "Whale Watching", "Humpback Whales", "Maalaea", "Lahaina", "Auau Channel", "Winter in Hawaii", "Wildlife"],
+    content: [
+      `Every winter, thousands of humpback whales leave their Alaskan feeding grounds and swim more than 3,000 miles to the warm, sheltered waters of Hawaii — and no island puts you closer to them than Maui. Whale watching on Maui is not a maybe. From January through March, the ʻAuʻau Channel between Maui, Lānaʻi, and Molokaʻi holds one of the densest concentrations of humpback whales on Earth, and breaching whales are visible from beaches, resort lanais, coastal walking paths, and roadside lookouts — sometimes before you have finished your morning coffee.
+
+This guide covers everything you need for the 2026–27 season: the best months and times of day, Maui's top free shore lookouts with exact locations, the whale watch tours actually worth booking and what they cost, plus the federal rules every visitor needs to know. Whether you are a binoculars-on-a-cliff person or a front-row-catamaran person, peak season is right now — here is how to make the most of it.`,
+      `**When Is the Best Time for Whale Watching on Maui?**
+
+The best time for whale watching on Maui is mid-January through mid-March, when humpback abundance in Hawaiian waters peaks. NOAA's Hawaiian Islands Humpback Whale National Marine Sanctuary puts the broader season at roughly November through April — the first whales typically arrive in October and November, numbers build through December, and by late January the channel is busy from sunrise to sunset. A few stragglers linger into May.
+
+If you have to pick a single month, pick February. The 2026 Sanctuary Ocean Count — a volunteer shore survey run across the islands — tallied more than 4,300 whale sightings over its three count days, with January and February nearly tied (1,954 and 1,935 sightings) before numbers dropped sharply in March as whales began migrating north. Late January delivers nearly the same density with slightly lighter crowds after the holiday rush.
+
+Time of day matters less than people think — whales are active around the clock — but mornings between about 8:00 and 11:00 AM usually bring the calmest seas and the best light for spotting blows from shore. And if you are on Maui in late January, February, or March 2027, you can join the count yourself: the 2027 Sanctuary Ocean Count, coordinated with the Great Whale Count on Maui and Lānaʻi, is set for January 30, February 27, and March 27, from 8:00 AM to 12:15 PM.`,
+      `**Why Maui Is Hawaii's Whale Watching Capital**
+
+Geography does the work. Humpbacks come to Hawaii to mate, give birth, and nurse their calves, and NOAA notes they congregate mostly in waters less than 600 feet deep. The ʻAuʻau Channel — the shallow basin ringed by Maui, Lānaʻi, Molokaʻi, and Kahoʻolawe — fits the bill perfectly: sheltered from open-ocean swell, warmed by the tropical sun, and sitting inside the Hawaiian Islands Humpback Whale National Marine Sanctuary, the only national marine sanctuary created to protect a single species.
+
+More than half of the entire North Pacific humpback population winters in Hawaiian waters, and the densest share of those whales piles into the channels around Maui. That is why Maui supports the state's largest whale watching fleet, why marine naturalists staff roadside lookouts all season, and why you can reliably watch whales from shore here without spending a dollar. It is also why the rules are enforced seriously — more on those below.
+
+A few things that make the experience even better when you understand them: humpbacks essentially fast all winter, living off blubber until they return to Alaska — there is nothing for them to eat in Hawaii, which is why every whale you see is here to breed, calve, or grow. Newborn calves are born roughly 10–15 feet long and already weigh about a ton, nursing on rich milk and gaining weight fast. And the haunting songs you can sometimes hear through a boat hull (or a hydrophone) come only from males — researchers believe singing plays a role in mating, and every male in the North Pacific sings roughly the same song each season, which then evolves year over year.`,
+      `**Best Shore-Based Whale Watching Spots on Maui**
+
+You do not need a boat. On a calm February morning you can count a dozen blows from the right stretch of coastline. These are the most reliable free lookouts, running west to south.
+
+**McGregor Point Lookout (Honoapiʻilani Hwy 30, near mile marker 9).** The single best shore spot on Maui — a signed, elevated pullout about 100 feet above the ʻAuʻau Channel between Māʻalaea and Olowalu. Free parking, wide sightlines toward Lānaʻi, and near-daily breaches in peak season. Bring binoculars; 8x or 10x turns distant splashes into clear flukes.
+
+**Papawai Scenic Lookout (Hwy 30, near mile marker 8.5).** The next pullout toward Lahaina, with the same channel view and usually thinner crowds than McGregor. During whale season, Pacific Whale Foundation naturalists are often stationed here in the mornings and early afternoon with spotting scopes and answers — a free education with your whale show.
+
+**Olowalu.** The coastal stretch between Papawai Point and Lahaina, where whales cruise surprisingly close over the Olowalu reef. Use the beach park pullouts rather than the highway shoulder — drivers slowing to look at whales cause rear-end crashes on this two-lane road every season.
+
+**Kāʻanapali Beach & Black Rock (Puʻu Kekaʻa).** Walk the beachfront path toward the Black Rock point; breaches a quarter-mile offshore are common, and the resort lawns give you a slightly elevated angle. The oceanfront restaurants along the boardwalk double as whale watching decks at sunset.
+
+**Kapalua Coastal Trail.** The paved trail linking Kapalua Bay toward D.T. Fleming Beach has several rocky points where whales pass close to shore, and sunset here with Molokaʻi as a backdrop is hard to beat.
+
+**Wailea Beach Path (South Maui).** A paved, mostly flat 1.5-mile walkway past the Wailea resorts, with benches facing the channel and Kahoʻolawe. The viewing angle is lower than the west side, but the south-facing water is glassy on most mornings and the path is stroller-friendly.
+
+**Kīhei: Kamaʻole Beach Parks & the Sanctuary Visitor Center.** Any of the three Kamaʻole parks works for casual viewing from the sand, and the Hawaiian Islands Humpback Whale National Marine Sanctuary's visitor center in Kīhei — free, open weekdays — pairs exhibits with an oceanfront viewing deck.
+
+**Bonus for north shore explorers:** Hoʻokipa Lookout near Pāʻia sees fewer whales than the leeward coast, but on calm mornings spouts are visible from the elevated lookout — and you get green sea turtles and world-class surfers below as a consolation prize either way.`,
+      `**Best Whale Watching Tours on Maui (2026–27 Season)**
+
+A boat puts you at eye level with 40-ton animals instead of watching from a cliff — worth doing at least once. Standard two-hour whale watches run about $60–$120 per adult this season, and February weekend departures sell out, so book ahead.
+
+**PacWhale Eco-Adventures (Māʻalaea Harbor).** Maui's largest whale watch operator, run by the nonprofit Pacific Whale Foundation — ticket revenue funds whale research and conservation. Two-hour trips on power catamarans depart Māʻalaea multiple times daily (recent schedule: 6:45 AM, 9:15 AM, 12:15 PM, and 2:45 PM) with certified marine naturalists and underwater hydrophones, so you can hear the males singing. Adults run roughly $100–$121 depending on departure and booking channel, with small-group options around $110–$130. If your naturalist does not spot a whale, you can return for another trip free within a year.
+
+**Trilogy Excursions (Lahaina Harbor & Kāʻanapali).** The sailing-catamaran pioneer is running from Lahaina Harbor again for the 2026–27 season, with whale watch sails including snacks and drinks around $95 per adult. Their Kāʻanapali sunset whale watch loads directly from the beach — barefoot, and you will get wet — pairing golden-hour light with the evening's whale activity.
+
+**Rafts & small boats (Kīhei & Lahaina).** For the closest-to-the-water experience, rigid-hull rafts like Redline Rafting run 1.5-hour small-group trips from Kīhei, and Ultimate Whale Watch operates fast, low-profile boats from Lahaina Harbor. Rafts are bumpier and wetter than catamarans — and most have no shade and no restroom — but when a whale surfaces nearby, you are at water level for it.
+
+**Which should you pick?** First-timers and families: a stable catamaran from Māʻalaea. Photographers and repeat visitors: a small raft. Romantics: a sunset sail. Whatever you book, morning departures are usually the smoothest, and anyone prone to seasickness should take medication a full hour before leaving the harbor.
+
+One money-saving note: from December through April, nearly every snorkel sail to Molokini or Lānaʻi doubles as a whale watch, because the boats cross prime whale water in both directions and crews stop for sightings. If a snorkel day is already on your itinerary, you may get your whale watching included — then spend your dedicated tour budget on a small-raft trip for the close-up experience.`,
+      `**Whale Watching Rules & Responsible Viewing**
+
+Humpback whales are protected by federal law, and Maui's waters are actively patrolled in season. The key rules every visitor should know:
+
+• **Stay 100 yards away.** It is illegal to approach within 100 yards of a humpback whale in Hawaiian waters — by boat, kayak, paddleboard, or swimming. If a whale approaches YOU — curious calves sometimes do — hold your position, keep boat engines in neutral, and enjoy the once-in-a-lifetime moment without pursuing.
+
+• **Drones stay 1,000 feet up.** Aircraft, including consumer drones, must remain at least 1,000 feet above humpback whales. Flying a drone low over a pod is a federal violation.
+
+• **No swimming with whales.** Unlike some destinations, Hawaii has no "swim with whales" industry, because approaching humpbacks in the water is illegal. Avoid any operator who offers it.
+
+• **Slow down on the water.** NOAA recommends vessels transit at 15 knots or less during whale season and post a dedicated lookout — vessel-whale collisions happen every year in Hawaii.
+
+If you see an entangled or distressed whale, call the NOAA Fisheries hotline at 888-256-9840 or hail the U.S. Coast Guard on VHF channel 16. To report harassment of whales, the NOAA enforcement line is 800-853-1964.`,
+      `**What to Bring (And How to Actually Photograph a Breach)**
+
+For shore sessions, pack binoculars (8x or 10x), polarized sunglasses, a hat, reef-safe sunscreen, water, and a camp chair if you plan to stay a while — whale watching rewards patience. Breaching whales often repeat: an animal that breaches once frequently breaches several more times over the following ten minutes, so keep your eyes and camera on the same patch of water after the first splash.
+
+For boat trips, bring a light windbreaker (morning channel air is cool from December through February), a camera with a strap, and sunscreen. Leave the tripod ashore — boat decks move too much for it — and set your shutter speed to 1/1000s or faster. Phone photographers should use burst mode and resist zooming digitally past 2x; crop later instead.
+
+One etiquette note for the highway lookouts: at McGregor and Papawai, park fully inside the pullout, watch for cyclists on the shoulder, and never stop on the road itself. The Honoapiʻilani is a working highway, and whale-related fender benders are a real seasonal problem.`,
+      `**Whale Watching on Maui: FAQ**
+
+**Can you see whales from shore on Maui?** Yes — easily, in season. McGregor Point and Papawai Point on the Honoapiʻilani Highway are the most reliable lookouts, and Kāʻanapali, Wailea, and Kīhei all deliver shore sightings. In peak months, you would have to be genuinely unlucky not to see a whale from the west or south Maui coast on a clear morning.
+
+**Is a Maui whale watching tour worth it?** If your budget allows one paid activity, yes. Shore viewing gives you breaches and blows at a distance; a boat gets you close enough — legally — to hear the trumpeting exhalations and watch calves tucked against their mothers. Most operators effectively guarantee sightings in peak season, and PacWhale offers a free return trip if you somehow see nothing.
+
+**What month has the most whales on Maui?** February, with late January a very close second. NOAA places peak abundance from January through March, and the 2026 volunteer Ocean Count recorded nearly identical totals in January (1,954) and February (1,935) before a steep March drop-off.
+
+**When do the whales leave Maui?** Numbers thin through March and April as adults and weaned calves begin the 3,000-mile swim back to Alaska. By May, only a few stragglers remain, and the channel is quiet again until the first scouts return the following fall.
+
+**Do I need binoculars?** For shore watching they transform the experience — 8x42 or 10x42 binoculars are ideal. On boat tours, whales are often close enough that you will want a camera instead; bring a strap, because decks move.`,
+      `**Sources:**
+• NOAA Hawaiian Islands Humpback Whale National Marine Sanctuary — Whale Season, Boating Guidelines & Viewing Distances (hawaiihumpbackwhale.noaa.gov)
+• NOAA Fisheries — Humpback Whale Approach Regulations, 50 CFR 224.103 (fisheries.noaa.gov)
+• NOAA Office of National Marine Sanctuaries — Sanctuary Ocean Count Results & 2027 Dates (sanctuaries.noaa.gov)
+• Sanctuary Ocean Count — 2027 Count Dates & Volunteer Information (oceancount.org)
+• Pacific Whale Foundation — PacWhale Eco-Adventures Whale Watch Tours & Great Whale Count (pacificwhale.org)
+• Trilogy Excursions — 2026–27 Whale Watch Sails from Lahaina & Kāʻanapali (sailtrilogy.com)
+• GoHawaii (Hawaii Tourism Authority) — Maui Whale Watching (gohawaii.com)`,
+    ],
+  },
 ];
 
 export const featuredBlogIds = [
+  "maui-whale-watching-guide",
   "oahu-winter-hikes",
   "january-hawaii-guide",
   "manta-ray-night-snorkel-big-island",
-  "new-years-sunrise-hawaii",
 ];
 
 // Future blog schedule (2 per month, 1st and 15th)
